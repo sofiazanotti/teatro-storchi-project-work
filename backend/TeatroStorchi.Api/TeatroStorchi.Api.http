@@ -1,0 +1,20 @@
+@TeatroStorchi.Api_HostAddress = http://localhost:5283
+
+GET {{TeatroStorchi.Api_HostAddress}}/api/theater/events
+Accept: application/json
+
+###
+GET {{TeatroStorchi.Api_HostAddress}}/api/theater/performances
+Accept: application/json
+
+###
+GET {{TeatroStorchi.Api_HostAddress}}/api/theater/visitors
+Accept: application/json
+
+###
+GET {{TeatroStorchi.Api_HostAddress}}/api/theater/reservations
+Accept: application/json
+
+###
+GET {{TeatroStorchi.Api_HostAddress}}/api/theater/feedback
+Accept: application/json

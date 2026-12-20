@@ -1,0 +1,358 @@
+html, body, #app {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+html {
+  font-size: 15px;
+}
+
+body,
+.v-application {
+  background: rgb(var(--v-theme-background));
+  color: rgb(var(--v-theme-on-background));
+  font-family: Roboto, sans-serif;
+  letter-spacing: 0;
+}
+
+.v-application,
+.v-main {
+  min-width: 0;
+}
+
+.v-card {
+  border-color: rgba(var(--v-border-color), 0.14) !important;
+  box-shadow: none !important;
+}
+
+.v-chip {
+  border-radius: 4px;
+  letter-spacing: 0.015em;
+}
+
+.app-drawer {
+  border-right: 1px solid rgba(var(--v-border-color), 0.14) !important;
+}
+
+.app-drawer .v-navigation-drawer__content,
+.app-drawer .v-navigation-drawer__append {
+  overflow-x: hidden;
+}
+
+.brand-block {
+  min-height: 88px;
+  padding: 18px 22px;
+}
+
+.brand-name {
+  font-size: 17px;
+  line-height: 1.15;
+}
+
+.brand-caption,
+.nav-section-label,
+.page-kicker,
+.metric-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.brand-caption,
+.nav-section-label {
+  color: rgba(var(--v-theme-on-surface), 0.58);
+}
+
+.brand-caption {
+  margin-top: 5px;
+}
+
+.nav-section-label {
+  padding: 24px 22px 8px;
+}
+
+.app-drawer .v-list {
+  padding: 4px 10px;
+}
+
+.app-drawer .v-list-item {
+  min-height: 42px;
+  margin: 2px 0;
+  border-radius: 5px;
+  color: rgba(var(--v-theme-on-surface), 0.68);
+  font-size: 13px;
+}
+
+.app-drawer .v-list-item--active {
+  border-left: 2px solid rgb(var(--v-theme-primary));
+  padding-left: 14px;
+  background: rgba(var(--v-theme-primary), 0.07);
+  color: rgb(var(--v-theme-primary));
+}
+
+.app-toolbar {
+  border-bottom: 1px solid rgba(var(--v-border-color), 0.14);
+}
+
+/* Evita che il cambio di stato del drawer animi e ridisegni il resto del layout. */
+.v-main,
+.v-app-bar {
+  transition: none !important;
+}
+
+.toolbar-context {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.035em;
+}
+
+.toolbar-context span {
+  margin: 0 8px;
+  color: rgba(var(--v-theme-on-surface), 0.48);
+}
+
+.page-shell {
+  width: min(100%, 1500px);
+  margin-inline: auto;
+}
+
+.page-heading {
+  margin-bottom: 30px;
+}
+
+.page-kicker {
+  margin-bottom: 8px;
+  color: rgb(var(--v-theme-secondary));
+}
+
+.page-title {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.page-description {
+  margin-top: 8px;
+  color: rgba(var(--v-theme-on-surface), 0.64);
+  font-size: 13px;
+}
+
+.metric-strip {
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.metric-cell {
+  min-height: 112px;
+  padding: 19px 22px;
+}
+
+.metric-cell + .metric-cell {
+  border-left: 1px solid rgba(var(--v-border-color), 0.14);
+}
+
+.metric-label {
+  color: rgba(var(--v-theme-on-surface), 0.58);
+}
+
+.metric-value {
+  margin-top: 12px;
+  font-size: 31px;
+  line-height: 1;
+}
+
+.content-card {
+  overflow: hidden;
+}
+
+.section-toolbar {
+  min-height: 60px;
+  padding-inline: 8px;
+}
+
+.section-toolbar .v-toolbar-title {
+  font-size: 20px;
+}
+
+.admin-table thead th {
+  height: 42px !important;
+  color: rgba(var(--v-theme-on-surface), 0.58) !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1em;
+}
+
+.admin-table tbody td {
+  height: 58px !important;
+  font-size: 13px;
+}
+
+.event-card {
+  height: 100%;
+  padding: 3px;
+  transition: border-color 140ms ease;
+}
+
+.event-card:hover {
+  border-color: rgba(var(--v-theme-primary), 0.42) !important;
+}
+
+.event-title {
+  font-size: 21px;
+  line-height: 1.2;
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background: rgb(var(--v-theme-background));
+}
+
+.login-card {
+  width: min(100%, 420px);
+  border-radius: 8px !important;
+}
+
+.app-drawer.v-navigation-drawer--rail:not(.v-navigation-drawer--expanded) .brand-block {
+  justify-content: center;
+  padding-inline: 0;
+}
+
+.app-drawer.v-navigation-drawer--rail:not(.v-navigation-drawer--expanded) .v-list {
+  padding-inline: 8px;
+}
+
+.app-drawer.v-navigation-drawer--rail:not(.v-navigation-drawer--expanded) .v-list-item {
+  grid-template-areas: "prepend";
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  padding-inline: 0 !important;
+}
+
+.app-drawer.v-navigation-drawer--rail:not(.v-navigation-drawer--expanded) .v-list-item__prepend {
+  grid-area: prepend;
+  justify-self: center;
+  margin: 0 !important;
+}
+
+.app-drawer.v-navigation-drawer--rail:not(.v-navigation-drawer--expanded) .v-list-item__prepend > .v-list-item__spacer {
+  display: none;
+}
+
+.app-drawer.v-navigation-drawer--rail:not(.v-navigation-drawer--expanded) .v-list-item__content {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .app-toolbar .v-toolbar__content {
+    padding-inline: 0;
+  }
+
+  .toolbar-menu-button,
+  .toolbar-theme-button,
+  .toolbar-logout-button {
+    width: 40px !important;
+    min-width: 40px !important;
+    flex: 0 0 40px;
+    margin-inline: 0 !important;
+  }
+
+  .toolbar-context {
+    flex: 1 1 auto;
+    font-size: 11px;
+  }
+
+  .toolbar-context-prefix {
+    display: none;
+  }
+
+  .page-shell {
+    width: 100%;
+    padding: 18px 14px !important;
+  }
+
+  .page-heading {
+    margin-bottom: 20px;
+  }
+
+  .page-title {
+    font-size: clamp(26px, 8vw, 36px);
+  }
+
+  .metric-cell {
+    min-height: 94px;
+    padding: 14px 16px;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .metric-cell + .metric-cell {
+    border-left: 0;
+    border-top: 1px solid rgba(var(--v-border-color), 0.14);
+  }
+}
+.v-btn {
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 500;
+}
+
+.v-field--outlined .v-field__outline {
+  opacity: 0.72;
+}
+
+.v-field input,
+.v-field textarea {
+  font-size: 13px;
+}
+
+.admin-table tbody tr:hover {
+  background: rgba(var(--v-theme-primary), 0.035);
+}
+
+.section-toolbar .v-text-field,
+.section-toolbar .v-select {
+  align-self: center;
+}
+
+.page-heading > div:last-child {
+  flex-shrink: 0;
+}
+
+.v-dialog .v-card-title {
+  font-size: 23px !important;
+  font-weight: 500 !important;
+}
+
+@media (max-width: 850px) {
+  .page-heading {
+    align-items: flex-start !important;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .toolbar-context {
+    font-size: 10px;
+  }
+
+  .page-heading > div:last-child {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .login-screen {
+    padding: 18px;
+  }
+}
