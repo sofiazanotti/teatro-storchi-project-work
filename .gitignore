@@ -1,0 +1,20 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+
+# Local development data protection keys
+backend/TeatroStorchi.Api/.local/
+
+# Local runtime databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Local environment variables
+**/.env
+**/.env.*
+!**/.env.example
