@@ -1,4 +1,4 @@
-# Teatro Storchi – Gestionale culturale
+# Teatro Storchi - Gestionale culturale
 
 Prototipo didattico per la digitalizzazione di alcuni processi di un teatro: catalogazione degli spettacoli, programmazione delle repliche, gestione dei visitatori, prenotazioni e raccolta feedback.
 
@@ -20,7 +20,7 @@ Riferimenti istituzionali: [Teatro Storchi sul sito del Comune di Modena](https:
 backend/TeatroStorchi.Api/
   Controllers/       API MVC: ricezione HTTP, validazione e orchestrazione
   Contracts/Theater/ DTO usati per richieste e risposte JSON
-  Data/              TheaterDbContext, migrazioni EF Core e seed demo
+  Data/              TheaterDbContext, contesto e seed demo
   Models/            Entità del dominio e relazioni
   Program.cs         Configurazione e avvio dell'applicazione
 frontend/src/
@@ -72,7 +72,7 @@ Credenziali demo: `admin@teatrostorchi.demo` / `StorchiDemo2026!`. Sono create a
 
 ## Dati dimostrativi
 
-Al primo avvio, il backend applica le migrazioni e inserisce spettacoli e repliche inventati, visitatori di esempio, alcune prenotazioni e feedback. Il seed è idempotente: i riavvii non duplicano gli elementi demo. I record creati dall’utente vengono marcati come dati non demo.
+Al primo avvio, il backend crea lo schema del database e inserisce spettacoli e repliche inventati, visitatori di esempio, alcune prenotazioni e feedback. Il seed è idempotente: i riavvii non duplicano gli elementi demo. I record creati dall’utente vengono marcati come dati non demo.
 
 ## Avvio in sviluppo
 
